@@ -1,0 +1,1 @@
+This github is my practise place ot understand github (after years of brake) and also partly my homepage and portfolio. lets see how it goes
